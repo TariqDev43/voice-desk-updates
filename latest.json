@@ -1,6 +1,14 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "starter": 1,
-  "sha256": "04b68b23329a8686329b426155f5624b7f89a4ea802eb9907772adba1846592b",
-  "signature": "9EwFtvyYLOPg7ILLyNZ7fSyJYAgA8z7d5oX9PXjfiQuqhDOmqf87syj4D4cpoWu8sqGeJ3QiS6smokUZ2Ii9CQ=="
+  "sha256": "3611c64991dcc985b43ef3fcab02597ea2002cbeea69878a84676b069688dc9a",
+  "signature": "SybeVPkJw+skNwOhXVqnZQ+PpYxYylVVkjOfC3/pAYIPMcxCtt2oPteVfb+d1pU4rYDrraPMsnEtJzir2VAZDQ==",
+  "size": 36927,
+  "notes": [
+    "The app looks for an update when it starts and shows its size. Nothing downloads until you press Download.",
+    "Settings now shows what is new and every past version.",
+    "Added Built by Tariq, with the website and email.",
+    "Easier to read dark colours and hint text."
+  ],
+  "notesSignature": "3eo9n6p2mhdKqNULownh7JBK8zwy2HJEhg9vZHsahrg+TFg9Vz/dzG1jXQ/zuLazpl6NrtI2qqm+sD1UPMhyDg=="
 }
